@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transport • VoyageFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-transport">
+  <div class="page-shell">
+    <header class="site-header backdrop">
+      <a class="logo" href="index.html">VoyageFlow</a>
+      <nav class="nav-links">
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="transport.html">Transport</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+      <button class="btn btn-glow">Sign In</button>
+    </header>
+
+    <main>
+      <section class="hero-section" id="transport-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Transport Options</span>
+            <h1>Choose the perfect way to travel</h1>
+            <p>Compare flights, trains, buses, rentals and local transit in an easy visual interface.</p>
+            <div class="hero-actions">
+              <form class="search-panel" id="heroSearch">
+                <input type="search" placeholder="Search transport style" aria-label="Search transport" />
+                <button type="submit">Search</button>
+              </form>
+              <button class="btn btn-secondary" id="heroExplore" data-target="#transport">View Options</button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-card"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="transport-section" id="transport">
+        <div class="section-header">
+          <p class="section-tag">Smart transport</p>
+          <h2>All transport choices in one place</h2>
+        </div>
+        <div class="transport-grid">
+          <article class="transport-card glass-card highlight">
+            <h3>Flights</h3>
+            <p>Real-time fares, seat options, and quick booking insights.</p>
+            <span>Avg 8h · $420</span>
+          </article>
+          <article class="transport-card glass-card">
+            <h3>Trains</h3>
+            <p>Comfortable routes, scenic journeys, and express ticket feed.</p>
+            <span>Avg 6h · $120</span>
+          </article>
+          <article class="transport-card glass-card">
+            <h3>Buses</h3>
+            <p>Budget-friendly routes and flexible transfer options.</p>
+            <span>From $24</span>
+          </article>
+          <article class="transport-card glass-card">
+            <h3>Rental Cars</h3>
+            <p>Premium cars, local pickup, and flexible return slots.</p>
+            <span>From $55/day</span>
+          </article>
+          <article class="transport-card glass-card">
+            <h3>Local transport</h3>
+            <p>Metro, buses, and ride-hailing with seamless route planning.</p>
+            <span>Live updates · Best value</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="guide-section">
+        <div class="section-header">
+          <p class="section-tag">Travel support</p>
+          <h2>Local transport tips and essential details</h2>
+        </div>
+        <div class="guide-grid">
+          <div class="guide-item glass-card">
+            <h4>Seat availability</h4>
+            <p>Check live seat maps and upgrade possibilities.</p>
+          </div>
+          <div class="guide-item glass-card">
+            <h4>Live timings</h4>
+            <p>Track departures, arrivals, and schedule changes.</p>
+          </div>
+          <div class="guide-item glass-card">
+            <h4>Price comparison</h4>
+            <p>Compare every option side-by-side for the best value.</p>
+          </div>
+          <div class="guide-item glass-card">
+            <h4>Local tips</h4>
+            <p>Find the fastest routes and safety guidance for the region.</p>
+          </div>
+          <div class="guide-item glass-card">
+            <h4>Emergency contacts</h4>
+            <p>Keep local transport support numbers on hand.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer backdrop">
+      <div class="footer-brand">
+        <strong>VoyageFlow</strong>
+        <p>Your transport guide for seamless travel planning.</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+
+      <div>
+        <div class="footer-social">
+          <a class="social-pill" href="#" aria-label="Instagram">IG</a>
+          <a class="social-pill" href="#" aria-label="Twitter">TW</a>
+          <a class="social-pill" href="#" aria-label="YouTube">YT</a>
+        </div>
+        <div class="footer-contact">
+          <a href="mailto:help@voyageflow.example" class="btn btn-secondary">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">© <span id="year">2026</span> VoyageFlow — All rights reserved · <a href="#">Privacy</a> · <a href="#">Terms</a></div>
+    </footer>
+    <div class="assistant-widget" id="assistantWidget">
+      <div class="assistant-header">
+        <span>AI Travel Assistant</span>
+        <button id="assistantClose">×</button>
+      </div>
+      <div class="assistant-body">
+        <p>Ask for destination ideas, packing tips, or itinerary help.</p>
+        <button class="btn btn-primary">Start Chat</button>
+      </div>
+    </div>
+    <button class="assistant-toggle" id="assistantToggle">AI Assistant</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

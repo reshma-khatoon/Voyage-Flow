@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planner • VoyageFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-planner">
+  <div class="page-shell">
+    <header class="site-header backdrop">
+      <a class="logo" href="index.html">VoyageFlow</a>
+      <nav class="nav-links">
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="transport.html">Transport</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+      <button class="btn btn-glow">Sign In</button>
+    </header>
+
+    <main>
+      <section class="hero-section" id="planner-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Journey Planner</span>
+            <h1>Plan every step of your adventure</h1>
+            <p>Create a full itinerary with budget guidance, travel season advice, and AI-backed suggestions.</p>
+            <div class="hero-actions">
+              <form class="search-panel" id="heroSearch">
+                <input type="search" placeholder="Search itinerary styles" aria-label="Search itinerary" />
+                <button type="submit">Find</button>
+              </form>
+              <button class="btn btn-secondary" id="heroExplore" data-target="#planner">Start Planning</button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-card"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="planner-section" id="planner">
+        <div class="planner-info">
+          <p class="section-tag">Trip builder</p>
+          <h2>Build a smart itinerary from start to finish</h2>
+          <p>Choose your starting location, destination, trip length, budget, and best season with interactive planning tools.</p>
+        </div>
+        <div class="planner-panel backdrop">
+          <div class="planner-step">
+            <label for="start-location">Starting location</label>
+            <input id="start-location" type="text" value="New York" readonly />
+          </div>
+          <div class="planner-step">
+            <label for="destination-select">Destination</label>
+            <select id="destination-select">
+              <option>Tokyo</option>
+              <option>Santorini</option>
+              <option>Rio de Janeiro</option>
+              <option>Queenstown</option>
+            </select>
+          </div>
+          <div class="planner-step">
+            <label>Trip length</label>
+            <div class="option-group">
+              <button>5 days</button>
+              <button class="active">10 days</button>
+              <button>14 days</button>
+            </div>
+          </div>
+          <div class="planner-step">
+            <label for="budget-range">Budget</label>
+            <input id="budget-range" type="range" min="800" max="5000" value="2200" />
+            <p class="range-value">$2,200 budget</p>
+          </div>
+          <div class="planner-step">
+            <label>Best season</label>
+            <div class="tags">
+              <span>Spring</span>
+              <span class="active">Autumn</span>
+              <span>Winter</span>
+            </div>
+          </div>
+          <button class="btn btn-primary">Generate Itinerary</button>
+        </div>
+      </section>
+
+      <section class="smart-features-section">
+        <div class="section-header">
+          <p class="section-tag">Smart Features</p>
+          <h2>AI-powered tools for smarter travel</h2>
+        </div>
+        <div class="feature-cards">
+          <article class="feature-card glass-card">
+            <h3>AI Trip Assistant</h3>
+            <p>Personalize every plan with smart suggestions and travel advice.</p>
+          </article>
+          <article class="feature-card glass-card">
+            <h3>Expense Tracker</h3>
+            <p>Keep budgets under control with real-time spend tracking.</p>
+          </article>
+          <article class="feature-card glass-card">
+            <h3>Mood Finder</h3>
+            <p>Match destinations to your vibe and travel style.</p>
+          </article>
+          <article class="feature-card glass-card">
+            <h3>Live Weather</h3>
+            <p>Check local weather and seasonal conditions instantly.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer backdrop">
+      <div class="footer-brand">
+        <strong>VoyageFlow</strong>
+        <p>Plan your travel story with intelligent tools and design-forward UX.</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+
+      <div>
+        <div class="footer-social">
+          <a class="social-pill" href="#" aria-label="Instagram">IG</a>
+          <a class="social-pill" href="#" aria-label="Twitter">TW</a>
+          <a class="social-pill" href="#" aria-label="YouTube">YT</a>
+        </div>
+        <div class="footer-contact">
+          <a href="mailto:help@voyageflow.example" class="btn btn-secondary">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">© <span id="year">2026</span> VoyageFlow — All rights reserved · <a href="#">Privacy</a> · <a href="#">Terms</a></div>
+    </footer>
+    <div class="assistant-widget" id="assistantWidget">
+      <div class="assistant-header">
+        <span>AI Travel Assistant</span>
+        <button id="assistantClose">×</button>
+      </div>
+      <div class="assistant-body">
+        <p>Ask for destination ideas, packing tips, or itinerary help.</p>
+        <button class="btn btn-primary">Start Chat</button>
+      </div>
+    </div>
+    <button class="assistant-toggle" id="assistantToggle">AI Assistant</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

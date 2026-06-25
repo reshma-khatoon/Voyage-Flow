@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stay • VoyageFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-stay">
+  <div class="page-shell">
+    <header class="site-header backdrop">
+      <a class="logo" href="index.html">VoyageFlow</a>
+      <nav class="nav-links">
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="transport.html">Transport</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+      <button class="btn btn-glow">Sign In</button>
+    </header>
+
+    <main>
+      <section class="hero-section" id="stay-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Stay & Comfort</span>
+            <h1>Find stays that feel like the destination</h1>
+            <p>Hotels, resorts, villas, and homestays curated for comfort, luxury, and local style.</p>
+            <div class="hero-actions">
+              <form class="search-panel" id="heroSearch">
+                <input type="search" placeholder="Search stays and experiences" aria-label="Search stays" />
+                <button type="submit">Search</button>
+              </form>
+              <button class="btn btn-secondary" id="heroExplore" data-target="#stay">Browse Stays</button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-card"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stay-section" id="stay">
+        <div class="section-header">
+          <p class="section-tag">Accommodations</p>
+          <h2>Curated stays for every traveler</h2>
+        </div>
+        <div class="stay-grid">
+          <article class="stay-card glass-card">
+            <div class="stay-image stay-hotel"></div>
+            <h3>Skyline Hotel</h3>
+            <p>City rooftop, spa lounge, and infinity pool views.</p>
+            <div class="card-meta">
+              <span>4.9 ★</span>
+              <span>$260/night</span>
+            </div>
+          </article>
+          <article class="stay-card glass-card">
+            <div class="stay-image stay-resort"></div>
+            <h3>Coastal Resort</h3>
+            <p>Beachfront villas, sunrise yoga, and private dinners.</p>
+            <div class="card-meta">
+              <span>4.8 ★</span>
+              <span>$330/night</span>
+            </div>
+          </article>
+          <article class="stay-card glass-card">
+            <div class="stay-image stay-villa"></div>
+            <h3>Ocean Villa</h3>
+            <p>Secluded luxury, privacy, and 360° room preview.</p>
+            <div class="card-meta">
+              <span>4.9 ★</span>
+              <span>$520/night</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="food-section">
+        <div class="section-header">
+          <p class="section-tag">Food & Cafes</p>
+          <h2>Local flavors curated for your stay</h2>
+        </div>
+        <div class="food-grid">
+          <article class="food-card glass-card">
+            <h3>Street Food Tour</h3>
+            <p>Must-try snacks, markets, and late-night bites.</p>
+            <span>Budget friendly</span>
+          </article>
+          <article class="food-card glass-card">
+            <h3>Cafe Culture</h3>
+            <p>Creative coffee, brunch spots, and artsy interiors.</p>
+            <span>Top rated</span>
+          </article>
+          <article class="food-card glass-card">
+            <h3>Signature Dining</h3>
+            <p>Modern cuisine, tasting menus, and chef-curated nights.</p>
+            <span>Premium</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer backdrop">
+      <div class="footer-brand">
+        <strong>VoyageFlow</strong>
+        <p>Stay inspired with curated accommodations and local food guides.</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+
+      <div>
+        <div class="footer-social">
+          <a class="social-pill" href="#" aria-label="Instagram">IG</a>
+          <a class="social-pill" href="#" aria-label="Twitter">TW</a>
+          <a class="social-pill" href="#" aria-label="YouTube">YT</a>
+        </div>
+        <div class="footer-contact">
+          <a href="mailto:help@voyageflow.example" class="btn btn-secondary">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">© <span id="year">2026</span> VoyageFlow — All rights reserved · <a href="#">Privacy</a> · <a href="#">Terms</a></div>
+    </footer>
+    <div class="assistant-widget" id="assistantWidget">
+      <div class="assistant-header">
+        <span>AI Travel Assistant</span>
+        <button id="assistantClose">×</button>
+      </div>
+      <div class="assistant-body">
+        <p>Ask for destination ideas, packing tips, or itinerary help.</p>
+        <button class="btn btn-primary">Start Chat</button>
+      </div>
+    </div>
+    <button class="assistant-toggle" id="assistantToggle">AI Assistant</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

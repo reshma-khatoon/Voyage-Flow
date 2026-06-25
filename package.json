@@ -1,0 +1,8 @@
+{
+  "name": "voyageflow",
+  "private": true,
+  "scripts": {
+    "dev": "cd backend && npm run dev",
+    "start": "cd backend && npm start"
+  }
+}

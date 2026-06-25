@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoyageFlow • Travel Beyond Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-home">
+  <div class="page-shell">
+    <header class="site-header backdrop">
+      <div class="logo">VoyageFlow</div>
+      <nav class="nav-links">
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="transport.html">Transport</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+      <button class="btn btn-glow">Sign In</button>
+    </header>
+
+    <main>
+      <section class="hero-section" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Premium travel experience</span>
+            <h1>Travel Beyond Limits</h1>
+            <p>From first step to final destination, plan a trip that's immersive, cinematic, and unforgettable.</p>
+            <div class="hero-actions">
+              <form class="search-panel" id="heroSearch">
+                <input type="search" placeholder="Search destinations, vibes, or dates" aria-label="Search destinations" />
+                <button type="submit">Explore</button>
+              </form>
+              <button class="btn btn-secondary" id="heroExplore" data-target="discover.html">Start Journey</button>
+            </div>
+            <div class="trending-bar">
+              <span>Trending:</span>
+              <div class="trend-pill">Tokyo</div>
+              <div class="trend-pill">Santorini</div>
+              <div class="trend-pill">Patagonia</div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-card">
+              <div class="flight-path">
+                <span class="plane"></span>
+                <svg viewBox="0 0 300 150" class="flight-line"><path d="M20 120 C80 30, 220 30, 280 80" fill="none" stroke="rgba(255,255,255,0.38)" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div class="visual-layer"></div>
+              <div class="destination-preview">
+                <h2>Explore the world</h2>
+                <p>Ocean beaches, mountain escapes, luxury resorts, and cultural cities all in one place.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-intro">
+        <div>
+          <p class="section-tag">Explore VoyageFlow</p>
+          <h2>Jump into the travel universe</h2>
+        </div>
+        <div class="filter-bar backdrop">
+          <a class="section-link" href="discover.html">Discover</a>
+          <a class="section-link" href="planner.html">Planner</a>
+          <a class="section-link" href="transport.html">Transport</a>
+          <a class="section-link" href="stay.html">Stay</a>
+          <a class="section-link" href="gallery.html">Gallery</a>
+        </div>
+      </section>
+
+      <section class="cards-grid">
+        <article class="destination-card glass-card">
+          <div class="card-badge">Destination</div>
+          <h3>Destination Discovery</h3>
+          <p>Explore popular spots, hidden gems, and curated categories for every travel mood.</p>
+          <a class="btn btn-secondary" href="discover.html">Open Discover</a>
+        </article>
+        <article class="destination-card glass-card">
+          <div class="card-badge">Planner</div>
+          <h3>Journey Planner</h3>
+          <p>Build step-by-step itineraries with budget, season, and itinerary suggestions.</p>
+          <a class="btn btn-secondary" href="planner.html">Open Planner</a>
+        </article>
+        <article class="destination-card glass-card">
+          <div class="card-badge">Transport</div>
+          <h3>Smart Transport</h3>
+          <p>Compare flights, trains, buses, rentals and local transit in one place.</p>
+          <a class="btn btn-secondary" href="transport.html">Open Transport</a>
+        </article>
+      </section>
+
+      <section class="planner-section">
+        <div class="planner-info">
+          <p class="section-tag">Stay & Visuals</p>
+          <h2>Curated stays and immersive gallery</h2>
+          <p>Choose premium accommodations and browse cinematic travel stories from around the globe.</p>
+        </div>
+        <div class="planner-panel backdrop">
+          <div class="planner-step">
+            <h4>Stay</h4>
+            <p>Hotels, resorts, villas, and unique homestays curated for every traveler.</p>
+          </div>
+          <div class="planner-step">
+            <h4>Visuals</h4>
+            <p>Gallery reels, drone footage, and storytelling posts to inspire your next trip.</p>
+          </div>
+          <button class="btn btn-primary">Browse Stays & Gallery</button>
+        </div>
+      </section>
+
+      <section class="reviews-section">
+        <div class="section-header">
+          <p class="section-tag">Community</p>
+          <h2>Real travel stories and reviews</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card glass-card">
+            <p>"VoyageFlow helped us plan a dream itinerary with perfect local spots."</p>
+            <span>— Maya, Bali</span>
+          </article>
+          <article class="review-card glass-card">
+            <p>"The curated experiences made our trip feel cinematic and effortless."</p>
+            <span>— Jordan, Tokyo</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer backdrop">
+      <div class="footer-brand">
+        <strong>VoyageFlow</strong>
+        <p>Modern travel planning from start to destination.</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+
+      <div>
+        <div class="footer-social">
+          <a class="social-pill" href="#" aria-label="Instagram">IG</a>
+          <a class="social-pill" href="#" aria-label="Twitter">TW</a>
+          <a class="social-pill" href="#" aria-label="YouTube">YT</a>
+        </div>
+        <div class="footer-contact">
+          <a href="mailto:help@voyageflow.example" class="btn btn-secondary">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">© <span id="year">2026</span> VoyageFlow — All rights reserved · <a href="#">Privacy</a> · <a href="#">Terms</a></div>
+    </footer>
+    <div class="assistant-widget" id="assistantWidget">
+      <div class="assistant-header">
+        <span>AI Travel Assistant</span>
+        <button id="assistantClose">×</button>
+      </div>
+      <div class="assistant-body">
+        <p>Ask for destination ideas, packing tips, or itinerary help.</p>
+        <button class="btn btn-primary">Start Chat</button>
+      </div>
+    </div>
+    <button class="assistant-toggle" id="assistantToggle">AI Assistant</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

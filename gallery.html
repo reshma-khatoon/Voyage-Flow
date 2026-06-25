@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery • VoyageFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-gallery">
+  <div class="page-shell">
+    <header class="site-header backdrop">
+      <a class="logo" href="index.html">VoyageFlow</a>
+      <nav class="nav-links">
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="transport.html">Transport</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+      <button class="btn btn-glow">Sign In</button>
+    </header>
+
+    <main>
+      <section class="hero-section" id="gallery-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Visual Experience</span>
+            <h1>Visual stories that transport you</h1>
+            <p>Immersive galleries, drone views, and before/after trip reels that inspire your next journey.</p>
+            <div class="hero-actions">
+              <form class="search-panel" id="heroSearch">
+                <input type="search" placeholder="Search travel visuals" aria-label="Search travel visuals" />
+                <button type="submit">Explore</button>
+              </form>
+              <button class="btn btn-secondary" id="heroExplore" data-target="#gallery">View Gallery</button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-card"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-header">
+          <p class="section-tag">Gallery</p>
+          <h2>Travel visuals and rewinds</h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-card large glass-card gallery-ocean">Drone-style ocean vista</div>
+          <div class="gallery-card glass-card gallery-skyline">City skyline at dusk</div>
+          <div class="gallery-card glass-card gallery-culture">Cultural street scenes</div>
+          <div class="gallery-card glass-card gallery-story">Before/after trip story</div>
+        </div>
+      </section>
+
+      <section class="reviews-section">
+        <div class="section-header">
+          <p class="section-tag">Community</p>
+          <h2>Travel stories from real explorers</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card glass-card">
+            <p>"VoyageFlow helped us plan a dream itinerary with perfect local spots."</p>
+            <span>— Maya, Bali</span>
+          </article>
+          <article class="review-card glass-card">
+            <p>"The curated experiences made our trip feel cinematic and effortless."</p>
+            <span>— Jordan, Tokyo</span>
+          </article>
+          <article class="review-card glass-card">
+            <p>"Love the food guides and hidden gem recommendations."</p>
+            <span>— Priya, Lisbon</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer backdrop">
+      <div class="footer-brand">
+        <strong>VoyageFlow</strong>
+        <p>Share and discover travel visuals with a creative community.</p>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="stay.html">Stay</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+
+      <div>
+        <div class="footer-social">
+          <a class="social-pill" href="#" aria-label="Instagram">IG</a>
+          <a class="social-pill" href="#" aria-label="Twitter">TW</a>
+          <a class="social-pill" href="#" aria-label="YouTube">YT</a>
+        </div>
+        <div class="footer-contact">
+          <a href="mailto:help@voyageflow.example" class="btn btn-secondary">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">© <span id="year">2026</span> VoyageFlow — All rights reserved · <a href="#">Privacy</a> · <a href="#">Terms</a></div>
+    </footer>
+    <div class="assistant-widget" id="assistantWidget">
+      <div class="assistant-header">
+        <span>AI Travel Assistant</span>
+        <button id="assistantClose">×</button>
+      </div>
+      <div class="assistant-body">
+        <p>Ask for destination ideas, packing tips, or itinerary help.</p>
+        <button class="btn btn-primary">Start Chat</button>
+      </div>
+    </div>
+    <button class="assistant-toggle" id="assistantToggle">AI Assistant</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
