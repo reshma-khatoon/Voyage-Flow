@@ -1,3 +1,115 @@
 {
-  "users": []
+  "users": [
+    {
+      "id": "demo-user",
+      "name": "Demo Traveler",
+      "email": "demo@voyageflow.com",
+      "password": "$2a$10$2V4D2S0hwLgYBwv7F5QfFO9v6Q2R8yXsCe7Y7zNGx2qC3t1f9t4SK",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "user-1784526234894",
+      "name": "Reshma Khatoon",
+      "email": "kreshma172007@gmail.com",
+      "password": "$2a$10$yr5t4G6VJgdKBBmkRsIvd.pPpugBYVrFCOzEl5//OqqifLHKbT5LO",
+      "createdAt": "2026-07-20T05:43:55.105Z"
+    }
+  ],
+  "destinations": [
+    {
+      "id": "dest-1",
+      "name": "Maldives",
+      "location": "Indian Ocean",
+      "description": "Overwater villas, turquoise lagoons, and sunset dinners.",
+      "category": "Beach",
+      "rating": 4.9,
+      "price": "$298/night"
+    },
+    {
+      "id": "dest-2",
+      "name": "Bhutan",
+      "location": "Himalayas",
+      "description": "Monastery treks, cultural immersion, and mountain serenity.",
+      "category": "Mountains",
+      "rating": 4.8,
+      "price": "$212/night"
+    },
+    {
+      "id": "dest-3",
+      "name": "Patagonia",
+      "location": "Argentina",
+      "description": "Glacier hikes and dramatic alpine landscapes.",
+      "category": "Adventure",
+      "rating": 4.7,
+      "price": "$180/night"
+    },
+    {
+      "id": "dest-4",
+      "name": "Santorini",
+      "location": "Greece",
+      "description": "Volcanic views, cliffside suites, and sea breeze sunsets.",
+      "category": "Luxury",
+      "rating": 4.9,
+      "price": "$340/night"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "hotel-1",
+      "name": "Skyline Hotel",
+      "address": "Tokyo",
+      "amenities": [
+        "spa",
+        "rooftop"
+      ],
+      "rating": 4.9
+    },
+    {
+      "id": "hotel-2",
+      "name": "Coastal Resort",
+      "address": "Santorini",
+      "amenities": [
+        "beach",
+        "pool"
+      ],
+      "rating": 4.8
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-1",
+      "name": "Harbor Table",
+      "address": "Tokyo",
+      "cuisine": "Japanese",
+      "rating": 4.8
+    },
+    {
+      "id": "rest-2",
+      "name": "Sunset Bistro",
+      "address": "Santorini",
+      "cuisine": "Mediterranean",
+      "rating": 4.9
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-1",
+      "name": "Sunrise Catamaran",
+      "description": "Ocean sail and breakfast on deck.",
+      "category": "Beach",
+      "rating": 4.8
+    },
+    {
+      "id": "act-2",
+      "name": "Cultural Walk",
+      "description": "Local markets and hidden heritage routes.",
+      "category": "Culture",
+      "rating": 4.7
+    }
+  ],
+  "assistantTips": [
+    "Try a slower pace with one iconic sight and one hidden café each day.",
+    "Book your flights earlier for the best value near weekends and holidays.",
+    "Mix one splurge stay with a low-cost local experience to balance the budget."
+  ]
 }
